@@ -1,0 +1,143 @@
+:root {
+  --temp-bg-mobile: url("//www.twoleavestea.com/cdn/shop/files/matcha_pour_mobile.webp?v=1785857048&width=720");
+  --temp-bg-desktop: url(desktop\ bg.png);
+}
+
+@font-face {
+  font-family: roboto;
+  src: url(Fonts/RobotoMono-Medium.ttf);
+}
+@font-face {
+  font-family: reckless;
+  src: url(Fonts/RecklessCondensedS-TRIAL-Book.woff);
+}
+@font-face {
+    font-family: figtree;
+    src: url(Fonts/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body > h2 {
+  font-family: roboto;
+  background-color: #2a2857;
+  color: white;
+  font-size: 0.78rem;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 0.5rem;
+  font-weight: 500;
+}
+main {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #fbf9eb;
+}
+
+header {
+  min-height: 90vh;
+  width: 100%;
+  background-color: #fbf9eb;
+  background-image: var(--temp-bg-desktop);
+  background-position: center 45%;
+  background-size: 140%;
+  padding: 1rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+nav {
+  width: 100%;
+  background-color: #fffefb;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: 201c1a;
+  padding: 0.8rem 1rem;
+  border-radius: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav1 {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-family: reckless;
+  font-size: 1.3rem;
+  width: 40%;
+}
+.nav1 h3 {
+  font-weight: 300;
+}
+
+.nav2 {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  font-size: 0.68rem;
+  font-family: roboto;
+  font-weight: 100;
+  text-transform: uppercase;
+  width: 54%;
+}
+.nav2 h3 {
+  font-weight: 500;
+}
+.nav2 img {
+  width: 16%;
+  height: auto;
+}
+
+.sub-nav2 i {
+  font-size: 1.6rem;
+  font-weight: 100;
+}
+
+.hero{
+    width: 40% ;
+    color: #fbf9eb;
+    padding: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.hero h1{
+    text-transform: capitalize;
+    font-size: 5rem;
+    font-weight: 100;
+    font-family: reckless;
+    width: 70%;
+}
+.hero p{
+    font-family: figtree;
+    font-weight: 400;
+    font-size: 1.1rem;
+}
+
+.hero button{
+  width: 13rem;
+  padding: 1rem 3.7rem;
+  font-size: 1.1rem;
+  border: 1px solid #201c1a;
+  border-radius: 2rem;
+  background-color: #2a2857;
+  color: #fbf9eb;
+  text-transform: capitalize;
+}
+
+
